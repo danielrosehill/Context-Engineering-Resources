@@ -16,6 +16,7 @@ Tools,CodeGraphContext/CodeGraphContext,https://github.com/CodeGraphContext/Code
 Tools,Compresr-ai/Context-Gateway,https://github.com/Compresr-ai/Context-Gateway,592,2026-04-14,Context Gateway is an agentic proxy that enhances any AI agent workflow with instant history compaction and context optimization tools
 Tools,Context-Engine-AI/Context-Engine,https://github.com/Context-Engine-AI/Context-Engine,386,2026-04-15,Context-Engine MCP - Agentic Context Compression Suite
 Tools,davis7dotsh/better-context,https://github.com/davis7dotsh/better-context,1049,2026-04-12,A better way to get up to date context on libraries/technologies in your projects
+Tools,knaisoma/data-olympus,https://github.com/knaisoma/data-olympus,7,2026-07-08,"Governance-grade project knowledge MCP server and CLI for coding agents, with reviewed rules, proposals, validity windows, and supersession-aware retrieval."
 Tools,feifeibear/long-context-attention,https://github.com/feifeibear/long-context-attention,665,2026-01-15,"USP: Unified (a.k.a. Hybrid, 2D) Sequence Parallel Attention for Long Context Transformers Model Training and Inference"
 Tools,FreeU-group/FreeTodo,https://github.com/FreeU-group/FreeTodo,2131,2026-04-14,Auto-Manage Your Personal Task Context with AI.
 Tools,GLips/Figma-Context-MCP,https://github.com/GLips/Figma-Context-MCP,14512,2026-04-20,MCP server to provide Figma layout information to AI coding agents like Cursor
