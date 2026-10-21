@@ -1,6 +1,6 @@
 # Context Engineering Resources
 
-[![Master Index](https://img.shields.io/badge/Master%20Index-All%20Repositories-purple?style=for-the-badge&logo=github)](https://github.com/danielrosehill/Index)
+[![Master Index](https://img.shields.io/badge/Master%20Index-All%20Repositories-purple?style=for-the-badge&logo=github)](https://github.com/danielrosehill/Start-Here)
 
 A curated collection of resources on **context engineering** — the practice of designing, structuring, retrieving, and managing the context that large language models and AI agents operate over. Covers tooling (MCP servers, context stores, retrieval layers), agent skills, educational material, and awesome lists.
 
