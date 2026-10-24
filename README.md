@@ -185,6 +185,12 @@ A memory-bank MCP server that builds a project-specific knowledge graph for IDE-
 
 [![View Repo](https://img.shields.io/badge/View-Repo-blue?style=flat&logo=github)](https://github.com/GreatScottyMac/context-portal) [![Stars](https://img.shields.io/github/stars/GreatScottyMac/context-portal?style=flat&logo=github)](https://github.com/GreatScottyMac/context-portal/stargazers) [![Last Commit](https://img.shields.io/github/last-commit/GreatScottyMac/context-portal?style=flat)](https://github.com/GreatScottyMac/context-portal/commits)
 
+### Data Olympus
+
+Governance-grade project knowledge MCP server and CLI for coding agents, with reviewed rules, proposals, validity windows, and supersession-aware retrieval.
+
+[![View Repo](https://img.shields.io/badge/View-Repo-blue?style=flat&logo=github)](https://github.com/knaisoma/data-olympus) [![Stars](https://img.shields.io/github/stars/knaisoma/data-olympus?style=flat&logo=github)](https://github.com/knaisoma/data-olympus/stargazers) [![Last Commit](https://img.shields.io/github/last-commit/knaisoma/data-olympus?style=flat)](https://github.com/knaisoma/data-olympus/commits)
+
 ### Context7
 
 Up-to-date code documentation for LLMs and AI code editors, available as an MCP server and hosted platform.
