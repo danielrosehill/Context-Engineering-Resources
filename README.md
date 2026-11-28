@@ -53,6 +53,12 @@ Hand-crafted Claude Code skills focused on improving agent output quality. Also 
 
 [![View Repo](https://img.shields.io/badge/View-Repo-blue?style=flat&logo=github)](https://github.com/NeoLabHQ/context-engineering-kit) [![Stars](https://img.shields.io/github/stars/NeoLabHQ/context-engineering-kit?style=flat&logo=github)](https://github.com/NeoLabHQ/context-engineering-kit/stargazers) [![Last Commit](https://img.shields.io/github/last-commit/NeoLabHQ/context-engineering-kit?style=flat)](https://github.com/NeoLabHQ/context-engineering-kit/commits)
 
+### 100x Engineer Skill
+
+Open source skill kit for Claude Code, Cursor and Codex that plans work before coding, keeps run state in files, and verifies the result with tests and formal checks before calling it done.
+
+[![View Repo](https://img.shields.io/badge/View-Repo-blue?style=flat&logo=github)](https://github.com/DeadInternetStudios/100x-engineer-skill) [![Stars](https://img.shields.io/github/stars/DeadInternetStudios/100x-engineer-skill?style=flat&logo=github)](https://github.com/DeadInternetStudios/100x-engineer-skill/stargazers) [![Last Commit](https://img.shields.io/github/last-commit/DeadInternetStudios/100x-engineer-skill?style=flat)](https://github.com/DeadInternetStudios/100x-engineer-skill/commits)
+
 ---
 
 ## Awesome Lists
